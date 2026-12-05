@@ -1,7 +1,7 @@
 ---
 title: "LandR _Biomass_regeneration_ Manual"
 subtitle: "v.1.1.0.9001"
-date: "Last updated: 2026-11-24"
+date: "Last updated: 2026-12-05"
 output:
   bookdown::html_document2:
     toc: true
@@ -67,7 +67,7 @@ We feel that this is more realistic ecologically, as resprouters will typically 
 Table \@ref(tab:moduleInputs-Biomass-regeneration) shows the full list of module inputs.
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleInputs-Biomass-regeneration)(\#tab:moduleInputs-Biomass-regeneration)List of (ref:Biomass-regeneration) input objects and their description.</caption>
+<caption>(\#tab:moduleInputs-Biomass-regeneration)List of (ref:Biomass-regeneration) input objects and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
@@ -137,7 +137,7 @@ Table \@ref(tab:moduleInputs-Biomass-regeneration) shows the full list of module
 Summary of user-visible parameters (Table \@ref(tab:moduleParams-Biomass-regeneration)):
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleParams-Biomass-regeneration)(\#tab:moduleParams-Biomass-regeneration)List of (ref:Biomass-regeneration) parameters and their description.</caption>
+<caption>(\#tab:moduleParams-Biomass-regeneration)List of (ref:Biomass-regeneration) parameters and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> paramName </th>
@@ -266,7 +266,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-Biomass-regener
 Description of the module outputs (Table \@ref(tab:moduleOutputs-Biomass-regeneration)).
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleOutputs-Biomass-regeneration)(\#tab:moduleOutputs-Biomass-regeneration)List of (ref:Biomass-regeneration) outputs and their description.</caption>
+<caption>(\#tab:moduleOutputs-Biomass-regeneration)List of (ref:Biomass-regeneration) outputs and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
