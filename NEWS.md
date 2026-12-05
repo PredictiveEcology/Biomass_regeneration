@@ -2,6 +2,7 @@ Known issues: <https://github.com/PredictiveEcology/Biomass_regeneration/issues>
 
 # Biomass_regeneration (development version)
 
+- The inputs, parameters and outputs tables of `Biomass_regeneration.Rmd` are drawn with `SpaDES.docs::moduleTable()` (SpaDES.docs 0.6.5.9000 or later). In a PDF they continue across pages with their header repeated, in place of a single float that was cut off at the bottom of the page or, when long enough, stopped LaTeX.
 - The README shows the module's events, the objects each reads and writes, and a figure per event, generated from the code (needs SpaDES.core 3.2.1.9068 or later; older versions leave them out).
 - `SpaDES.core` is now in `reqdPkgs` (`scheduleEvent()`, `P()` are used).
 
